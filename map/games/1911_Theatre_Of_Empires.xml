@@ -6774,7 +6774,7 @@
             <unitPlacement quantity="4" territory="North Siam" unitType="infantry"/>
             <unitPlacement quantity="4" territory="South Siam" unitType="infantry"/>
             <unitPlacement owner="Chinese" quantity="1" territory="Yan'an" unitType="factory"/>
-            <unitPlacement owner="Chinese" quantity="4" territory="Chungking" unitType="factory"/>
+            <unitPlacement owner="Chinese" quantity="1" territory="Chungking" unitType="factory"/>
             <unitPlacement owner="Chinese" quantity="2" territory="Kirin" unitType="conscript"/>
             <unitPlacement owner="Chinese" quantity="2" territory="Aigon" unitType="conscript"/>
             <unitPlacement owner="Chinese" quantity="3" territory="Fushun" unitType="conscript"/>
